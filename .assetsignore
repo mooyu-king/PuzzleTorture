@@ -1,0 +1,17 @@
+.git
+.git/**
+.github/**
+.wrangler/**
+node_modules/**
+wrangler.*
+.gitignore
+.gitattributes
+.assetsignore
+.env*
+.dev.vars*
+README*
+PROJECT_NOTES*
+AGENTS*
+HANDOFF*
+PRD*
+*.log

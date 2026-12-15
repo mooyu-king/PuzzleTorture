@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://puzzletorture.org/sitemap.xml

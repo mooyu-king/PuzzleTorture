@@ -1,0 +1,11 @@
+.wrangler/
+.dev.vars*
+.env*
+*.log
+node_modules/
+.qa/
+.next/
+AGENTS*
+HANDOFF*
+PROJECT_NOTES*
+PRD*
