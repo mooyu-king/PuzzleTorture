@@ -1,6 +1,5 @@
-:HL["/_next/static/css/834e87a2cb703a16.css","style"]
-:HL["/_next/static/css/6cdf8b0de3817f85.css","style"]
+:HL["/_next/static/css/7176ab2b8e1fffb6.css","style"]
 :HL["/puzzletorture-logo.webp","image"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"slug","t":"d","k":"terms","s":["_not-found","_global-error","cut-lab","level-guide","manifest.webmanifest","robots.txt","sitemap.xml"]},"h":65632,"c":"$Q2"}]]
-0:{"b":"XKauulj--B8dN7kGQMITC","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
+0:{"b":"e84tjzCITvx2Rs0UY67PR","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
