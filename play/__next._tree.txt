@@ -1,0 +1,6 @@
+:HL["/_next/static/css/b56162e52ff28646.css","style"]
+:HL["/_next/static/css/6cdf8b0de3817f85.css","style"]
+:HL["/puzzletorture-logo.webp","image"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"play","h":96,"c":"$Q2"}]]
+0:{"b":"sN0pBUzk2eaaImpW2UkHe","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

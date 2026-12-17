@@ -3,3 +3,8 @@
 /*
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
+# Partner player
+/play/*
+  Content-Security-Policy: frame-ancestors 'self' https://screw.games https://digoutthevillage.xyz https://everylastgraingame.online
+  X-Robots-Tag: noindex, nofollow
+  Cache-Control: no-cache
