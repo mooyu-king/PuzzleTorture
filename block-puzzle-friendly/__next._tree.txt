@@ -1,0 +1,7 @@
+:HL["/_next/static/css/87da225e5c926f57.css","style"]
+:HL["/_next/static/css/3a28e93f3e0994fa.css","style"]
+:HL["/_next/static/css/ca8c39eb0916c701.css","style"]
+:HL["/puzzletorture-logo.webp","image"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"block-puzzle-friendly","h":96,"c":"$Q2"}]]
+0:{"b":"wNuIPzJnvkTG0RLowLaIZ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
