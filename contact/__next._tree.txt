@@ -3,4 +3,4 @@
 :HL["/puzzletorture-logo.webp","image"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"slug","t":"d","k":"contact","s":["_not-found","_global-error","block-puzzle-friendly","cut-lab","level-guide","manifest.webmanifest","play","pokemon-puzzle","robots.txt","sitemap.xml"]},"h":65632,"c":"$Q2"}]]
-0:{"b":"-xTEPptimF52X6tno1QpK","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
+0:{"b":"7x5hWFzjAeg745OFLsYNZ","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}

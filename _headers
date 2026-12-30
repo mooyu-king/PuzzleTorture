@@ -8,3 +8,8 @@
   Content-Security-Policy: frame-ancestors 'self' https://screw.games https://digoutthevillage.xyz https://everylastgraingame.online
   X-Robots-Tag: noindex, nofollow
   Cache-Control: no-cache
+# Dedicated game
+/player/pokemon-puzzle/*
+  Content-Security-Policy: frame-ancestors 'self' https://screw.games https://digoutthevillage.xyz https://everylastgraingame.online; script-src 'self' 'unsafe-inline'; connect-src 'self'; worker-src 'none'; img-src 'self' data: blob:; object-src 'none'
+  X-Robots-Tag: noindex, nofollow
+  Cache-Control: no-cache
