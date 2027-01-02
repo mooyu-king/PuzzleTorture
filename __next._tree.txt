@@ -2,4 +2,4 @@
 :HL["/_next/static/css/3a28e93f3e0994fa.css","style"]
 :HL["/puzzletorture-logo.webp","image"]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"7x5hWFzjAeg745OFLsYNZ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"OAjxC5VP2QRDMbzz5EI1z","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
